@@ -408,6 +408,7 @@ h2.tit{margin-bottom:16px}
 ::selection{background:rgba(233,184,152,.6);color:var(--verde)}
 .rsvp-sec input{border-radius:0;-webkit-appearance:none;appearance:none}
 .rsvp-sec input:focus{border-bottom-color:var(--melo);background:rgba(255,255,255,.04)}
+.rsvp-sec .ayuda{display:block;margin-top:5px;font-size:13px;line-height:1.4;letter-spacing:.01em;text-transform:none;opacity:.8}
 .rsvp-sec label.mal input{border-bottom-color:#F3A27A}
 .plazo{display:inline-block;margin:2px auto 0;padding:6px 14px;border:1px dashed rgba(241,233,220,.55);border-radius:99px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#F1E9DC}
 .rsvp-sec .plazo-w{text-align:center;margin:0}
@@ -684,7 +685,7 @@ section.blanco+section.blanco{border-top:1px solid rgba(78,107,58,.08)}
       <label class="no-voy"><input type="radio" name="vienes" value="No podré ir"><span data-de="Ich kann leider nicht kommen">No podr&eacute; ir</span></label>
     </fieldset>
     <label id="caja-acomp" hidden><span data-de="Vor- und Nachname deiner Begleitung">Nombre y apellido de tu acompa&ntilde;ante</span> <span class="req">*</span><input id="f-acomp" type="text" placeholder="Nombre y apellido" data-de-ph="Vor- und Nachname"></label>
-    <label class="si-viene"><span data-de="Hast du Allergien oder Unverträglichkeiten?">&iquest;Tienes alguna alergia o restricci&oacute;n alimentaria?</span> <span class="req">*</span><input id="f-alergias" type="text" placeholder="Si no tienes ninguna, escribe &laquo;ninguna&raquo;" data-de-ph="Falls keine, schreib „keine“"></label>
+    <label class="si-viene"><span data-de="Hast du Allergien oder Unverträglichkeiten?">&iquest;Tienes alguna alergia o restricci&oacute;n alimentaria?</span> <span class="req">*</span><span class="ayuda" data-de="Zum Beispiel: Zöliakie, vegetarisch, vegan…">Por ejemplo: celiaco/a, vegetariano/a, vegano/a&hellip;</span><input id="f-alergias" type="text" placeholder="Si no tienes ninguna, escribe &laquo;ninguna&raquo;" data-de-ph="Falls keine, schreib „keine“"></label>
     <fieldset class="opc si-viene"><legend><span data-de="Brauchst du den Bus nach Sa Bassa Rotja?">&iquest;Necesitar&aacute;s transporte en bus a Sa Bassa Rotja?</span> <span class="req">*</span></legend>
       <label><input type="radio" name="bus" value="Sí"><span data-de="Ja">S&iacute;</span></label>
       <label><input type="radio" name="bus" value="No"><span data-de="Nein">No</span></label>
